@@ -26,7 +26,7 @@ runs:
       uses: kota65535/github-asdf-parse-action@v2
       id: versions
     - name: Setup terraform
-      uses: hashicorp/setup-terraform@v3
+      uses: hashicorp/setup-terraform@b9cd54a3c349d3f38e8881555d616ced269862dd # v3.1.2
       with:
         terraform_version: ${{ inputs.terraform-version }}
         terraform_wrapper: false
